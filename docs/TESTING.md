@@ -14,7 +14,7 @@ Tests use the standard `testing` package and package `llmsessionreplay_test`; th
 
 ## What the tests cover
 
-The tests are in `*_test.go` files next to the package. The specification does not name individual test files; the suite covers these observable behaviors:
+The tests are in `*_test.go` files next to the package. The suite covers these observable behaviors:
 
 - Recorder writes one line with the documented request hash for `Request{Model: "m", Messages: []Message{{Role: "user", Content: "hi"}}, MaxTokens: 16}` and returns the fake's full `Response{Text: "hello", StopReason: "end", InputTokens: 3, OutputTokens: 1}`.
 - Replayer returns the same response without calling an inner client; a second call gives `ErrExhausted` with `ReplayError` code `exhausted` and consumes nothing.

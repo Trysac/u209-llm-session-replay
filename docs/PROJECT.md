@@ -24,7 +24,7 @@ Out of scope:
 
 | Date | Event |
 |---|---|
-| Not recorded | The specification does not include dated milestones. |
+| Not recorded | No dated milestones are recorded yet. |
 
 ## Effort metrics
 
